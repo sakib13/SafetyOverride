@@ -8,6 +8,10 @@
 /[Oo]bj/
 /[Bb]uild/
 /[Bb]uilds/
+# Player build output folders (contain IL2CPP-generated C++ and are ~1 GB)
+/NewBuild/
+/NewBuild2/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
 *.log

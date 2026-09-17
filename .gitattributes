@@ -1,0 +1,9 @@
+# GitHub Linguist language detection
+#
+# Unity's IL2CPP backend transpiles the project's C# into C++ when making a
+# player build. That generated C++ is not source code we write, so exclude it
+# from the repository language statistics (otherwise it dwarfs the real C#).
+NewBuild/**                                       linguist-generated=true
+NewBuild2/**                                      linguist-generated=true
+*_BackUpThisFolder_ButDontShipItWithYourGame/**   linguist-generated=true
+**/il2cppOutput/**                                linguist-generated=true
