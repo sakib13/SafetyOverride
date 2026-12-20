@@ -2,6 +2,8 @@
 
 Safety Override is a collocated mixed reality game built for Meta Quest headsets. Two users sit at the same table, each wearing a headset, and they see different virtual objects depending on their role. The project runs on Unity with Photon Fusion for networking and an Arduino for physical input and output.
 
+Project page: https://glitchvein.com/safety-override
+
 ## Introduction
 
 Safety Override is inspired by [Keep Talking and Nobody Explodes](https://keeptalkinggame.com/), a game where one player sees a bomb and the other has a manual with defusal instructions. Neither player can complete the task alone and they must communicate constantly. Safety Override takes that same asymmetric collaboration concept and brings it into collocated mixed reality, where both players are inside the experience together, sitting at the same physical table, sharing the same virtual space.
